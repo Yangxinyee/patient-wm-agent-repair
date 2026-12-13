@@ -1,7 +1,8 @@
 # Can AI Agents Repair Patient World Models?
 
 Code, result files and the agents' full transcripts for the paper *Can AI Agents Repair Patient World Models?* by Xinye
-Yang, Yuli Wang and Harrison Bai (preprint: link to follow). Corresponding author: Harrison Bai,
+Yang, Yuli Wang and Harrison Bai ([arXiv:2612.13763](https://arxiv.org/abs/2612.13763); paper page:
+<https://yangxinyee.github.io/papers/agents-repair-patient-world-models/>). Corresponding author: Harrison Bai,
 <harrison.bai@cuanschutz.edu>. Repository: <https://github.com/Yangxinyee/patient-wm-agent-repair>.
 
 AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug
@@ -198,6 +199,20 @@ wrote: its helper modules and notes). The harness's own logs are not included. T
 that identifiers of the computing environment (paths, user names, provider prefixes of model names) are replaced by
 neutral placeholders such as `<repo>` or left out. `agent_runs/replay/` holds the outputs of
 the agents' estimation code replayed unchanged on the main and the no-effect world's records.
+
+## Citation
+
+```bibtex
+@article{yang2026repair,
+  title   = {Can AI Agents Repair Patient World Models?},
+  author  = {Yang, Xinye and Wang, Yuli and Bai, Harrison},
+  journal = {arXiv preprint arXiv:2612.13763},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.13763}
+}
+```
+
+`CITATION.cff` has the same entry for GitHub's "Cite this repository".
 
 ## License
 
